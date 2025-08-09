@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .item {
+            background: white;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 10px;
+            width: 200px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .item img, .item video {
+            max-width: 100%;
+            border-radius: 5px;
+        }
+        .caption {
+            margin-top: 8px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Media Gallery</h1>
+<div class="gallery">
+    <div class="item">
+        <img src="black and white.png" alt="Black and White Logo">
+        <div class="caption">Black and White</div>
+    </div>
+    <div class="item">
+        <img src="buisiness card pg 1.png" alt="Business Card Page 1">
+        <div class="caption">Business Card Page 1</div>
+    </div>
+    <div class="item">
+        <img src="buisiness card pg 2.png" alt="Business Card Page 2">
+        <div class="caption">Business Card Page 2</div>
+    </div>
+    <div class="item">
+        <img src="gifvid.gif" alt="GIF Animation">
+        <div class="caption">GIF</div>
+    </div>
+    <div class="item">
+        <video controls>
+            <source src="mp4 video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="caption">MP4 Video</div>
+    </div>
+    <div class="item">
+        <img src="original colored.png" alt="Original Colored Logo">
+        <div class="caption">Original Colored</div>
+    </div>
+    <div class="item">
+        <img src="transparent.png" alt="Transparent Logo">
+        <div class="caption">Transparent</div>
+    </div>
+</div>
+
+</body>
+</html>
